@@ -89,6 +89,10 @@ https://www.riobotz.com/tutorials
 Raspberry Pi Resources for Beginners<br>
 https://github.com/vbookshelf/Raspberry-Pi-Resources-for-Beginners
 
+3- Awesome Embodied AI<br>
+Bilingual guide to robotics hardware, components and software projects<br>
+https://github.com/fendouai/awesome-embodied-ai
+
 
 <br>
 
